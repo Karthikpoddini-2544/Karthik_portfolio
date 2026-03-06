@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Karthik Poddini — AI & ML Engineer Portfolio. Generative AI Developer building intelligent systems, automation workflows, and AI-driven applications.">
+    <title>Karthik Poddini | AI & ML Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cursor Glow -->
+    <div id="cursor-glow"></div>
+    <div id="cursor-trail"></div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-ring"></div>
+        <p class="loading-text">Initializing System…</p>
+    </div>
+
+    <!-- Background Layers -->
+    <canvas id="particles-canvas"></canvas>
+    <canvas id="matrix-canvas"></canvas>
+    <div class="circuit-bg"></div>
+
+    <!-- ======== NAVBAR ======== -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">
+            KP
+            <span>AI Systems</span>
+        </a>
+        <div class="nav-links" id="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#certifications">Certifications</a>            <a href="#resume">Resume</a>            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-burger" id="nav-burger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    System Online
+                </div>
+                <h1 class="hero-name">
+                    <span class="gradient-text">Karthik Poddini</span>
+                </h1>
+                <p class="hero-role">AI & ML Engineer | Generative AI Developer</p>
+                <div class="hero-typing">
+                    <span id="typing-text"></span><span class="cursor"></span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="resume.pdf" class="btn btn-outline" id="btn-resume" target="_blank">Download Resume</a>
+                    <a href="#contact" class="btn btn-outline">Contact</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-container">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-core">
+                        <img src="profile.jpeg" alt="Karthik Poddini" class="avatar-img">
+                    </div>
+                    <div class="floating-icons">
+                        <span class="floating-icon">🤖</span>
+                        <span class="floating-icon">⚡</span>
+                        <span class="floating-icon">🧠</span>
+                        <span class="floating-icon">💻</span>
+                        <span class="floating-icon">🔮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== RESUME ======== -->
+    <section class="section" id="resume">
+        <div class="section-header reveal">
+            <span class="section-label">// Resume</span>
+            <h2 class="section-title">Resume</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="resume-content reveal" style="text-align:center;">
+            <a href="resume.pdf" target="_blank" class="btn btn-primary">View / Download Resume</a>
+        </div>
+    </section>
+
+    <!-- ======== ABOUT ======== -->
+    <section class="section" id="about">
+        <div class="section-header reveal">
+            <span class="section-label">// Who Am I</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+            <div class="glass-card reveal">
+                <p class="about-text">
+                    B.Tech Computer Science <strong>(AI & ML)</strong> student building AI-driven applications,
+                    automation workflows, and intelligent systems. Skilled in <strong>Generative AI</strong>,
+                    prompt engineering, frontend development, and AI automation tools.
+                </p>
+                <p class="about-text">
+                    Passionate about leveraging cutting-edge AI technologies to create innovative solutions.
+                    I specialize in building <strong>intelligent automation pipelines</strong>, enhancing user
+                    experiences
+                    with <strong>LLM-powered applications</strong>, and developing robust full-stack projects that push
+                    the boundaries of what's possible with modern AI.
+                </p>
+            </div>
+            <div class="stats-grid reveal">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">AI Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">Automation Workflows</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="9">0</div>
+                    <div class="stat-label">Certifications</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label">GitHub Repositories</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== SKILLS ======== -->
+    <section class="section" id="skills">
+        <div class="section-header reveal">
+            <span class="section-label">// Tech Stack</span>
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="skills-categories">
+
+            <!-- Programming -->
+            <div class="reveal">
+                <h3 class="skill-category-title">Programming</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span class="skill-icon">🐍</span>
+                        <span class="skill-name">Python</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">⚙️</span>
+                        <span class="skill-name">C</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Development -->
+            <div class="reveal">
+                <h3 class="skill-category-title">Web Development</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span class="skill-icon">🌐</span>
+                        <span class="skill-name">HTML</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🎨</span>
+                        <span class="skill-name">CSS</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">⚡</span>
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI / ML -->
+            <div class="reveal">
+                <h3 class="skill-category-title">AI / Machine Learning</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span class="skill-icon">🤖</span>
+                        <span class="skill-name">Generative AI</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">💡</span>
+                        <span class="skill-name">Prompt Engineering</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🧠</span>
+                        <span class="skill-name">LLM Basics</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🔗</span>
+                        <span class="skill-name">AI Agents</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="reveal">
+                <h3 class="skill-category-title">Tools & Platforms</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span class="skill-icon">🐙</span>
+                        <span class="skill-name">GitHub</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">📝</span>
+                        <span class="skill-name">VS Code</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">💬</span>
+                        <span class="skill-name">ChatGPT</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🔮</span>
+                        <span class="skill-name">Claude</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🔄</span>
+                        <span class="skill-name">n8n</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🚀</span>
+                        <span class="skill-name">Antigravity</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======== PROJECTS ======== -->
+    <section class="section" id="projects">
+        <div class="section-header reveal">
+            <span class="section-label">// Featured Work</span>
+            <h2 class="section-title">Projects</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card reveal" data-project="hemato">
+                <div class="project-header">
+                    <div class="project-icon">🔬</div>
+                    <div>
+                        <h3 class="project-title">HematoVision</h3>
+                        <span class="project-subtitle">Blood Cell Classification</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <p class="project-desc">
+                        Deep learning model for blood cell image classification. Achieved 92% accuracy using a transfer
+                        learning CNN model.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Deep Learning</span>
+                        <span class="project-tag">Transfer Learning</span>
+                        <span class="project-tag">CNN</span>
+                        <span class="project-tag">92% Accuracy</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card reveal" data-project="n8n">
+                <div class="project-header">
+                    <div class="project-icon">🤖</div>
+                    <div>
+                        <h3 class="project-title">n8n AI Chatbot</h3>
+                        <span class="project-subtitle">Workflow Automation</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <p class="project-desc">
+                        AI chatbot built using workflow automation with LLM integration and node-based automation
+                        pipelines.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">n8n</span>
+                        <span class="project-tag">LLM</span>
+                        <span class="project-tag">Automation</span>
+                        <span class="project-tag">Chatbot</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card reveal" data-project="streetlight">
+                <div class="project-header">
+                    <div class="project-icon">💡</div>
+                    <div>
+                        <h3 class="project-title">Auto Street Light</h3>
+                        <span class="project-subtitle">IoT Automation</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <p class="project-desc">
+                        Sensor-based automated street lighting system designed for energy efficiency and smart city
+                        applications.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">IoT</span>
+                        <span class="project-tag">Sensors</span>
+                        <span class="project-tag">Energy Saving</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card reveal" data-project="portfolio">
+                <div class="project-header">
+                    <div class="project-icon">🌐</div>
+                    <div>
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <span class="project-subtitle">Web Development</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <p class="project-desc">
+                        Responsive, futuristic web portfolio built from scratch using HTML, CSS, and JavaScript with
+                        cinematic animations.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">Animations</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">✕</button>
+            <h3 class="modal-title" id="modal-title"></h3>
+            <p class="modal-desc" id="modal-desc"></p>
+            <ul class="modal-features" id="modal-features"></ul>
+        </div>
+    </div>
+
+    <!-- ======== EXPERIENCE ======== -->
+    <section class="section" id="experience">
+        <div class="section-header reveal">
+            <span class="section-label">// Journey</span>
+            <h2 class="section-title">Experience</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="timeline-date">2023 — Present</span>
+                    <h3 class="timeline-title">Academic Project Work</h3>
+                    <p class="timeline-org">BVC Engineering College</p>
+                    <ul class="timeline-desc">
+                        <li>Python-based ML projects and research</li>
+                        <li>AI tools usage and integration</li>
+                        <li>GitHub version control and collaboration</li>
+                        <li>Debugging and optimization of ML pipelines</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== CERTIFICATIONS ======== -->
+    <section class="section" id="certifications">
+        <div class="section-header reveal">
+            <span class="section-label">// Credentials</span>
+            <h2 class="section-title">Certifications</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="certs-scroll-container reveal">
+            <div class="certs-track">
+                <div class="cert-badge">
+                    <div class="cert-icon">🎓</div>
+                    <p class="cert-name">AI for Beginners</p>
+                    <p class="cert-org">HP LIFE</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">🧠</div>
+                    <p class="cert-name">Artificial Intelligence Fundamentals</p>
+                    <p class="cert-org">IBM</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">📊</div>
+                    <p class="cert-name">AI & Data Science</p>
+                    <p class="cert-org">Infosys</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">🚀</div>
+                    <p class="cert-name">iON Career Edge</p>
+                    <p class="cert-org">TCS</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">🤖</div>
+                    <p class="cert-name">AI / ML Program</p>
+                    <p class="cert-org">SmartBridge</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">🐍</div>
+                    <p class="cert-name">Python for Beginners</p>
+                    <p class="cert-org">Udemy</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">📈</div>
+                    <p class="cert-name">Python with Machine Learning</p>
+                    <p class="cert-org">TalentShine</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">🔄</div>
+                    <p class="cert-name">n8n: Complete Guide to Automation</p>
+                    <p class="cert-org">Analytics Vidhya</p>
+                </div>
+                <div class="cert-badge">
+                    <div class="cert-icon">🟣</div>
+                    <p class="cert-name">Claude Code in Action</p>
+                    <p class="cert-org">Anthropic</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== CONTACT ======== -->
+    <section class="section" id="contact">
+        <div class="section-header reveal">
+            <span class="section-label">// Get In Touch</span>
+            <h2 class="section-title">Contact</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <a href="mailto:poddinirajesh@gmail.com" class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <p class="contact-label">Email</p>
+                        <p class="contact-value">poddinirajesh@gmail.com</p>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com/in/karthik-poddini-377481325" target="_blank" class="contact-item">
+                    <div class="contact-icon">💼</div>
+                    <div>
+                        <p class="contact-label">LinkedIn</p>
+                        <p class="contact-value">linkedin.com/in/karthik-poddini</p>
+                    </div>
+                </a>
+                <a href="https://github.com/Karthikpoddini-2544" target="_blank" class="contact-item">
+                    <div class="contact-icon">🐙</div>
+                    <div>
+                        <p class="contact-label">GitHub</p>
+                        <p class="contact-value">github.com/Karthikpoddini-2544</p>
+                    </div>
+                </a>
+            </div>
+            <form class="contact-form glass-card reveal" id="contact-form">
+                <div class="form-group">
+                    <input type="text" class="form-input" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-input" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-input" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer">
+        <p class="footer-text">
+            Designed & Built by <span class="highlight">Karthik Poddini</span> — © 2026 All Rights Reserved
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
